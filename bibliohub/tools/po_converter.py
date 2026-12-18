@@ -55,7 +55,7 @@ CITTA = {
 }
 
 # Prezzo di listino = prezzo scontato / 0.85 (ottenuto sperimentalmente)
-PRICE_FACTOR = Decimal("1.1764705882")
+PRICE_FACTOR = Decimal("1.0")
 
 
 def clean_text(value):
